@@ -1,3 +1,24 @@
-# unac-digital-library
-(PUSH, coming soon)
-Enterprise-grade digital repository engineered for UNAC. Achieves $0 operational costs via Oracle Cloud and Google Drive integration, supporting 10k+ users with high-speed automated processing.
+# UNAC Digital Library
+
+> **Estado: en pausa.** El código existe en local, en otro equipo, y todavía no está subido.
+> Este README guarda la idea para retomarlo.
+
+## La idea
+
+Repositorio digital de exámenes pasados para estudiantes de la FIIS de la Universidad Nacional del Callao (UNAC):
+un solo lugar para consultar y descargar los PDF de exámenes.
+
+## Cómo estaba planteado
+
+- **Almacenamiento en Google Drive** (API de Drive) y **servidor en Oracle Cloud**, con la meta de costo
+  operativo cercano a cero.
+- **Gestión documental:** almacenar y procesar de forma automática más de 300 PDF de exámenes.
+
+Stack: Oracle Cloud · Google Drive API.
+
+## Para retomarlo
+
+1. Buscar la carpeta del proyecto en el otro equipo.
+2. Subir el código en una rama nueva y abrir un PR. **Nunca subir las credenciales de la API de Google Drive**
+   (el `.gitignore` ya las excluye).
+3. Completar este README: arquitectura, cómo ejecutarlo, capturas y una demo, si la hay.
