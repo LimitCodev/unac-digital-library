@@ -6,14 +6,13 @@
 ## La idea
 
 Repositorio digital de exámenes pasados para estudiantes de la FIIS de la Universidad Nacional del Callao (UNAC):
-un solo lugar para buscar, ver y descargar los PDF de exámenes por curso y ciclo.
+un solo lugar para consultar y descargar los PDF de exámenes.
 
 ## Cómo estaba planteado
 
 - **Almacenamiento en Google Drive** (API de Drive) y **servidor en Oracle Cloud**, con la meta de costo
   operativo cercano a cero.
-- **Gestión documental:** carga y organización de más de 300 PDF de exámenes, con procesamiento automático
-  (clasificación por curso y ciclo).
+- **Gestión documental:** almacenar y procesar de forma automática más de 300 PDF de exámenes.
 
 Stack: Oracle Cloud · Google Drive API.
 
